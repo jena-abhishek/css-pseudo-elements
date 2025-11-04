@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz | The Best or Nothing</title>
+    <!-- Google Fonts for Professional Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" href="https://www.mercedes-benz.com/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">MERCEDES-BENZ</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#lineup">Lineup</a>
+            <a href="#innovation">Innovation</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>MERCEDES-BENZ</h1>
+        <div class="tagline">THE BEST OR NOTHING</div>
+        <a href="#lineup" class="cta-button">Explore the Lineup</a>
+        <div class="scroll-indicator"><i class="fas fa-chevron-down"></i></div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h2>Mercedes-Benz Lineup: The Epitome of Luxury, Power, and Innovation</h2>
+        <p>
+            The Mercedes-Benz lineup showcases a perfect harmony of luxury, performance, and
+            cutting-edge technology. Each series is designed to cater to different driving
+            experiences — from timeless elegance to high-performance thrills and ultra-luxurious
+            comfort.
+        </p>
+
+        <section class="series-grid" id="lineup">
+            <!-- Classy Series -->
+            <div class="series-card">
+                <img src="https://www.carsdb.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMFBlSnc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f7944813a137caae9f8e038523a4c98242bef2ae/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RkhKbGMybDZaVjkwYjE5c2FXMXBkRnNIYVFJQUJHa0NBQU09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--0f3989554d7f2eba7dd9d6c034875bdaa1403393/324362.ECE.MB.jpg" alt="Mercedes S-Class" class="series-image">
+                <div class="card-content">
+                    <h4>Classy Series</h4>
+                    <ul>
+                        <li><i class="fas fa-star"></i> C-Class</li>
+                        <li><i class="fas fa-star"></i> E-Class</li>
+                        <li><i class="fas fa-crown"></i> S-Class</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- AMG Series -->
+            <div class="series-card">
+                <img src="https://wallpaperaccess.com/full/3870011.jpg" alt="Mercedes AMG" class="series-image">
+                <div class="card-content">
+                    <h4>AMG Series</h4>
+                    <ul>
+                        <li><i class="fas fa-bolt"></i> AMG A45 S</li>
+                        <li><i class="fas fa-truck-monster"></i> AMG G63</li>
+                        <li><i class="fas fa-tachometer-alt"></i> AMG GT</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Maybach Series -->
+            <div class="series-card">
+                <img src="https://wallpapercave.com/wp/wp10761539.jpg" alt="Mercedes Maybach" class="series-image">
+                <div class="card-content">
+                    <h4>Maybach Series</h4>
+                    <ul>
+                        <li><i class="fas fa-gem"></i> Maybach S-Class</li>
+                        <li><i class="fas fa-car-side"></i> Maybach GLS 600</li>
+                        <li><i class="fas fa-charging-station"></i> Maybach EQS SUV</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">MERCEDES-BENZ</div>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p>© 2025 MERCEDES-BENZ | DRIVING PERFORMANCE SINCE 1926</p>
+    </footer>
+
+    <!-- JavaScript for Nav Scroll Effect -->
+    <script>
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 100);
+        });
+    </script>
+</body>
+</html>
